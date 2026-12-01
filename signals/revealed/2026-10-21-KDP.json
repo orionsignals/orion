@@ -1,0 +1,25 @@
+{
+ "commitment": "defe1bc5bbcd7105b697c8805769760633df8a4b3c4872e173701031dfd358c6",
+ "item": {
+  "atr": 0.7971,
+  "initial_stop": 33.0358,
+  "planned_entry": "2026-10-21T09:35:00-04:00",
+  "rank": 2,
+  "risk_pct_of_equity": 1.5,
+  "score": 6.5048,
+  "state": "IGNITION",
+  "stop_atr": 2.0,
+  "ticker": "KDP"
+ },
+ "kind": "entry",
+ "outcome": {
+  "bought": true,
+  "entered": "2026-10-21T13:43",
+  "exit_reason": "swing exit: trail",
+  "exited": "2026-12-01T14:43"
+ },
+ "revealed_at": "2026-12-01",
+ "salt": "09cb7f3fde36d3535d335d2e80545911",
+ "session": "2026-10-21",
+ "ticker": "KDP"
+}

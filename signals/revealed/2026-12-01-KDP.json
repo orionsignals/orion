@@ -1,0 +1,16 @@
+{
+ "commitment": "a3bb5180a088f3c07481a8011a23abe8ccfda37c782d5526da050d6d0b1d64cf",
+ "item": {
+  "reason": "trail",
+  "ticker": "KDP"
+ },
+ "kind": "exit",
+ "outcome": {
+  "exited": "2026-12-01T14:43",
+  "sold": true
+ },
+ "revealed_at": "2026-12-01",
+ "salt": "f51ab21b14e0ec4a9266cc6f29c8d9d1",
+ "session": "2026-12-01",
+ "ticker": "KDP"
+}
