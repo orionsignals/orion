@@ -2,6 +2,20 @@
  {
   "session": "2026-12-02",
   "stage": "preopen",
+  "published_at": "2026-12-02T13:55:19+00:00",
+  "n_entries": 0,
+  "n_exits": 0,
+  "market_filter_on": false,
+  "sha256": "32813e1c3954cac9681d9f1b92ce794a6e2156ebe9254e0d8b65aaaf85cd38da",
+  "seq": 2,
+  "note": null,
+  "signature": "bxFgMhuJmNbTthK1s+nAuwQ8bPd4AZK5jSvwILhfMlMlrUSiuT4IAHaOJf+Rfa+CerOfB4ChYsNZgzVlhQUxBA==",
+  "file": "2026-12-02-preopen-2.json",
+  "revealed": []
+ },
+ {
+  "session": "2026-12-02",
+  "stage": "preopen",
   "published_at": "2026-12-02T11:09:58+00:00",
   "n_entries": 0,
   "n_exits": 0,
