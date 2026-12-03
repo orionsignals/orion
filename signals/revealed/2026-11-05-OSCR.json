@@ -1,0 +1,23 @@
+{
+ "commitment": "3f06013df344beb42bcace163259a83be79affd04de9dddb552e79529125f243",
+ "item": {
+  "atr": 1.7229,
+  "initial_stop": 31.7442,
+  "planned_entry": "2026-11-05T09:35:00-05:00",
+  "rank": 2,
+  "risk_pct_of_equity": 1.5,
+  "score": 5.2725,
+  "state": "IGNITION",
+  "stop_atr": 2.0,
+  "ticker": "OSCR"
+ },
+ "kind": "entry",
+ "outcome": {
+  "bought": false,
+  "note": "no position was opened on this signal"
+ },
+ "revealed_at": "2026-12-03",
+ "salt": "0a969b3985f5572c17e128f033de5b1f",
+ "session": "2026-11-05",
+ "ticker": "OSCR"
+}

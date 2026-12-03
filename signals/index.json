@@ -1,5 +1,19 @@
 [
  {
+  "session": "2026-12-03",
+  "stage": "preopen",
+  "published_at": "2026-12-03T13:56:25+00:00",
+  "n_entries": 0,
+  "n_exits": 0,
+  "market_filter_on": false,
+  "sha256": "18ad65bef47aa1d880d76b94053219090ef2d3bbc82b692494ddfaef6d045573",
+  "seq": 1,
+  "note": null,
+  "signature": "2m08FZJV0dZvEdrkgl6r1ymWpnZXLZuENl08ZTceJ189KDy+zb6PfcbYZRdI1MPwWrceHuZDwn9y4kHxWjAhDQ==",
+  "file": "2026-12-03-preopen.json",
+  "revealed": []
+ },
+ {
   "session": "2026-12-02",
   "stage": "preopen",
   "published_at": "2026-12-02T13:55:19+00:00",
@@ -603,7 +617,61 @@
   "note": null,
   "signature": "qPArKoZA8/5dE86ZIgGZlHqj613mwGSxUUPPEWQLfRV0BW0awnQeYM/N43EIy6bAL/cE03WKL70iaWzKRZ11CQ==",
   "file": "2026-11-05-preopen-2.json",
-  "revealed": []
+  "revealed": [
+   {
+    "kind": "entry",
+    "ticker": "MSFT",
+    "file": "2026-11-05-MSFT.json",
+    "revealed_at": "2026-12-03",
+    "outcome": {
+     "bought": false,
+     "note": "no position was opened on this signal"
+    },
+    "item": {
+     "atr": 15.0257,
+     "initial_stop": 525.7486,
+     "planned_entry": "2026-11-05T09:35:00-05:00",
+     "rank": 3,
+     "risk_pct_of_equity": 1.5,
+     "score": 3.8171,
+     "state": "IGNITION",
+     "stop_atr": 2.0,
+     "ticker": "MSFT"
+    }
+   },
+   {
+    "kind": "entry",
+    "ticker": "OSCR",
+    "file": "2026-11-05-OSCR.json",
+    "revealed_at": "2026-12-03",
+    "outcome": {
+     "bought": false,
+     "note": "no position was opened on this signal"
+    },
+    "item": {
+     "atr": 1.7229,
+     "initial_stop": 31.7442,
+     "planned_entry": "2026-11-05T09:35:00-05:00",
+     "rank": 2,
+     "risk_pct_of_equity": 1.5,
+     "score": 5.2725,
+     "state": "IGNITION",
+     "stop_atr": 2.0,
+     "ticker": "OSCR"
+    }
+   },
+   {
+    "kind": "trend_sleeve",
+    "ticker": null,
+    "file": "2026-11-05-trend_sleeve.json",
+    "revealed_at": "2026-12-03",
+    "outcome": {},
+    "item": {
+     "liquidate": false,
+     "targets": null
+    }
+   }
+  ]
  },
  {
   "session": "2026-11-05",
@@ -617,7 +685,61 @@
   "note": null,
   "signature": "vK/g5idJxvH+BOpY3XydDfbV4FmglXaR2oK3NMebhf+utJsjxM6075IhZzhEUGK6wWsez5bSx04OFCiTq4bhCA==",
   "file": "2026-11-05-preopen.json",
-  "revealed": []
+  "revealed": [
+   {
+    "kind": "entry",
+    "ticker": "MSFT",
+    "file": "2026-11-05-MSFT.json",
+    "revealed_at": "2026-12-03",
+    "outcome": {
+     "bought": false,
+     "note": "no position was opened on this signal"
+    },
+    "item": {
+     "atr": 15.0257,
+     "initial_stop": 525.7486,
+     "planned_entry": "2026-11-05T09:35:00-05:00",
+     "rank": 3,
+     "risk_pct_of_equity": 1.5,
+     "score": 3.8171,
+     "state": "IGNITION",
+     "stop_atr": 2.0,
+     "ticker": "MSFT"
+    }
+   },
+   {
+    "kind": "entry",
+    "ticker": "OSCR",
+    "file": "2026-11-05-OSCR.json",
+    "revealed_at": "2026-12-03",
+    "outcome": {
+     "bought": false,
+     "note": "no position was opened on this signal"
+    },
+    "item": {
+     "atr": 1.7229,
+     "initial_stop": 31.7442,
+     "planned_entry": "2026-11-05T09:35:00-05:00",
+     "rank": 2,
+     "risk_pct_of_equity": 1.5,
+     "score": 5.2725,
+     "state": "IGNITION",
+     "stop_atr": 2.0,
+     "ticker": "OSCR"
+    }
+   },
+   {
+    "kind": "trend_sleeve",
+    "ticker": null,
+    "file": "2026-11-05-trend_sleeve.json",
+    "revealed_at": "2026-12-03",
+    "outcome": {},
+    "item": {
+     "liquidate": false,
+     "targets": null
+    }
+   }
+  ]
  },
  {
   "session": "2026-11-04",
