@@ -1,5 +1,19 @@
 [
  {
+  "session": "2026-12-04",
+  "stage": "preopen",
+  "published_at": "2026-12-04T10:44:21+00:00",
+  "n_entries": 0,
+  "n_exits": 0,
+  "market_filter_on": false,
+  "sha256": "7836ff0299a0a23dcbe34f40e8eba3569d04b329f6a57c7802d3469a1cba57ea",
+  "seq": 1,
+  "note": null,
+  "signature": "UaW9CMVV1cUvXSMiXP90wMH10KnYBDMMresK90RHEiCa02BwN484mw1XnkiFEznk972LTjd8RXGPuOjtCx79Ag==",
+  "file": "2026-12-04-preopen.json",
+  "revealed": []
+ },
+ {
   "session": "2026-12-03",
   "stage": "preopen",
   "published_at": "2026-12-03T13:56:25+00:00",
@@ -573,6 +587,27 @@
      "reason": "stop",
      "ticker": "NUE"
     }
+   },
+   {
+    "kind": "trend_sleeve",
+    "ticker": null,
+    "file": "2026-11-06-trend_sleeve.json",
+    "revealed_at": "2026-12-04",
+    "outcome": {},
+    "item": {
+     "liquidate": false,
+     "targets": {
+      "DBC": 0.0809,
+      "PSQ": 0.0692,
+      "RWM": 0.0937,
+      "SPY": 0.1105,
+      "TBF": 0.1384,
+      "USO": 0.0357,
+      "UUP": 0.3143,
+      "XLE": 0.0628,
+      "XLF": 0.0944
+     }
+    }
    }
   ]
  },
@@ -601,6 +636,27 @@
     "item": {
      "reason": "stop",
      "ticker": "NUE"
+    }
+   },
+   {
+    "kind": "trend_sleeve",
+    "ticker": null,
+    "file": "2026-11-06-trend_sleeve.json",
+    "revealed_at": "2026-12-04",
+    "outcome": {},
+    "item": {
+     "liquidate": false,
+     "targets": {
+      "DBC": 0.0809,
+      "PSQ": 0.0692,
+      "RWM": 0.0937,
+      "SPY": 0.1105,
+      "TBF": 0.1384,
+      "USO": 0.0357,
+      "UUP": 0.3143,
+      "XLE": 0.0628,
+      "XLF": 0.0944
+     }
     }
    }
   ]
