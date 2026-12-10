@@ -1,5 +1,19 @@
 [
  {
+  "session": "2026-12-10",
+  "stage": "preopen",
+  "published_at": "2026-12-10T03:31:43+00:00",
+  "n_entries": 0,
+  "n_exits": 0,
+  "market_filter_on": false,
+  "sha256": "a4b80a62eaf0ba3e82bf0b2c08229761b45c44122a24ffd4b0d02a8235122d47",
+  "seq": 1,
+  "note": null,
+  "signature": "RhDptS/kS9yI+v9wOGjY1B1rzRo7NLAOvCfsN6CvHeCKmBvZE2F/YWlRdX8/MBYmvMLHGQ8t2YkiAVndUpmdBQ==",
+  "file": "2026-12-10-preopen.json",
+  "revealed": []
+ },
+ {
   "session": "2026-12-09",
   "stage": "preopen",
   "published_at": "2026-12-09T05:55:12+00:00",
@@ -497,6 +511,17 @@
      "stop_atr": 2.0,
      "ticker": "ZETA"
     }
+   },
+   {
+    "kind": "trend_sleeve",
+    "ticker": null,
+    "file": "2026-11-12-trend_sleeve.json",
+    "revealed_at": "2026-12-10",
+    "outcome": {},
+    "item": {
+     "liquidate": true,
+     "targets": null
+    }
    }
   ]
  },
@@ -557,6 +582,17 @@
      "state": "IGNITION",
      "stop_atr": 2.0,
      "ticker": "ZETA"
+    }
+   },
+   {
+    "kind": "trend_sleeve",
+    "ticker": null,
+    "file": "2026-11-12-trend_sleeve.json",
+    "revealed_at": "2026-12-10",
+    "outcome": {},
+    "item": {
+     "liquidate": true,
+     "targets": null
     }
    }
   ]
