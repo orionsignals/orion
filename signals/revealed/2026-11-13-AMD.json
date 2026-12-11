@@ -1,0 +1,23 @@
+{
+ "commitment": "1e16938e7c7e987bfbebc715cdda73a8e70672b7e6b010c8c8ca1570de714977",
+ "item": {
+  "atr": 44.6108,
+  "initial_stop": 496.0784,
+  "planned_entry": "2026-11-13T09:35:00-05:00",
+  "rank": 1,
+  "risk_pct_of_equity": 1.5,
+  "score": 3.344,
+  "state": "IGNITION",
+  "stop_atr": 2.0,
+  "ticker": "AMD"
+ },
+ "kind": "entry",
+ "outcome": {
+  "bought": false,
+  "note": "no position was opened on this signal"
+ },
+ "revealed_at": "2026-12-11",
+ "salt": "278cda6e332db78b6b1af55ce7957c45",
+ "session": "2026-11-13",
+ "ticker": "AMD"
+}

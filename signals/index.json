@@ -1,5 +1,19 @@
 [
  {
+  "session": "2026-12-11",
+  "stage": "preopen",
+  "published_at": "2026-12-11T06:06:14+00:00",
+  "n_entries": 0,
+  "n_exits": 0,
+  "market_filter_on": false,
+  "sha256": "69eedbb7db695ec58d0f219aa8a0fd6ca15c8e8fd5efb8c23948b5abfce28fd1",
+  "seq": 1,
+  "note": null,
+  "signature": "TsbRNauhOB6gHeqJdfHQviglxOX7tQKkRUhXd93x3waq2hwENniYWsWtujFHL3X1x+O5bsmkTju/EdzWj0bNDw==",
+  "file": "2026-12-11-preopen.json",
+  "revealed": []
+ },
+ {
   "session": "2026-12-10",
   "stage": "preopen",
   "published_at": "2026-12-10T03:31:43+00:00",
@@ -437,7 +451,40 @@
   "note": null,
   "signature": "oYa2uLJmYtUtn78JNo2DE9chyNNad5XYccc1M52N4C1G6VrbYg5CdMk2dupsOiR3jEEHmCdBAg1mCtwhw17MCQ==",
   "file": "2026-11-13-preopen-2.json",
-  "revealed": []
+  "revealed": [
+   {
+    "kind": "entry",
+    "ticker": "AMD",
+    "file": "2026-11-13-AMD.json",
+    "revealed_at": "2026-12-11",
+    "outcome": {
+     "bought": false,
+     "note": "no position was opened on this signal"
+    },
+    "item": {
+     "atr": 44.6108,
+     "initial_stop": 496.0784,
+     "planned_entry": "2026-11-13T09:35:00-05:00",
+     "rank": 1,
+     "risk_pct_of_equity": 1.5,
+     "score": 3.344,
+     "state": "IGNITION",
+     "stop_atr": 2.0,
+     "ticker": "AMD"
+    }
+   },
+   {
+    "kind": "trend_sleeve",
+    "ticker": null,
+    "file": "2026-11-13-trend_sleeve.json",
+    "revealed_at": "2026-12-11",
+    "outcome": {},
+    "item": {
+     "liquidate": false,
+     "targets": null
+    }
+   }
+  ]
  },
  {
   "session": "2026-11-13",
@@ -451,7 +498,40 @@
   "note": null,
   "signature": "2n+YgXxuBjb0aX7TaNgYSsVdy84qH4ezXSFTROu4oA71oM5h8N8/BbOcpNAs1+mbGAE9bn4qdJOaoRlXM/pKCA==",
   "file": "2026-11-13-preopen.json",
-  "revealed": []
+  "revealed": [
+   {
+    "kind": "entry",
+    "ticker": "AMD",
+    "file": "2026-11-13-AMD.json",
+    "revealed_at": "2026-12-11",
+    "outcome": {
+     "bought": false,
+     "note": "no position was opened on this signal"
+    },
+    "item": {
+     "atr": 44.6108,
+     "initial_stop": 496.0784,
+     "planned_entry": "2026-11-13T09:35:00-05:00",
+     "rank": 1,
+     "risk_pct_of_equity": 1.5,
+     "score": 3.344,
+     "state": "IGNITION",
+     "stop_atr": 2.0,
+     "ticker": "AMD"
+    }
+   },
+   {
+    "kind": "trend_sleeve",
+    "ticker": null,
+    "file": "2026-11-13-trend_sleeve.json",
+    "revealed_at": "2026-12-11",
+    "outcome": {},
+    "item": {
+     "liquidate": false,
+     "targets": null
+    }
+   }
+  ]
  },
  {
   "session": "2026-11-12",
