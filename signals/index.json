@@ -1,5 +1,19 @@
 [
  {
+  "session": "2026-12-14",
+  "stage": "preopen",
+  "published_at": "2026-12-14T13:56:58+00:00",
+  "n_entries": 0,
+  "n_exits": 0,
+  "market_filter_on": false,
+  "sha256": "eab1d5c1dad9d061f351a8db6be046a9449798f518d54d3543cb6ba46c419358",
+  "seq": 1,
+  "note": null,
+  "signature": "vZspnu9XxOWz86ajpVyM2iq5f0mkN2rRHcN7x9CcLK6u3/s77EkZxk8I9E/MaWARBFtd4KHm1FN+jjGIj1JcCQ==",
+  "file": "2026-12-14-preopen.json",
+  "revealed": []
+ },
+ {
   "session": "2026-12-11",
   "stage": "preopen",
   "published_at": "2026-12-11T06:06:14+00:00",
@@ -437,7 +451,31 @@
   "note": null,
   "signature": "yzp9hIiLqr0jNaFXn1VcZ2pjWEj9urUzVf4cd7EaImr2YdLy70wA4Eh2Pcoi/utnnygoQia52PjoN6D0x0GXAw==",
   "file": "2026-11-16-preopen.json",
-  "revealed": []
+  "revealed": [
+   {
+    "kind": "trend_sleeve",
+    "ticker": null,
+    "file": "2026-11-16-trend_sleeve.json",
+    "revealed_at": "2026-12-14",
+    "outcome": {},
+    "item": {
+     "liquidate": false,
+     "targets": {
+      "DBC": 0.0703,
+      "EFA": 0.0884,
+      "PSQ": 0.0547,
+      "RWM": 0.0729,
+      "SPY": 0.0883,
+      "TBF": 0.1204,
+      "USO": 0.0301,
+      "UUP": 0.2576,
+      "VNQ": 0.0843,
+      "XLE": 0.0534,
+      "XLF": 0.0797
+     }
+    }
+   }
+  ]
  },
  {
   "session": "2026-11-13",
