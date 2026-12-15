@@ -1,0 +1,25 @@
+{
+ "commitment": "b08e20318f9f0ca55cf803fa8e2dd6c0655c4ea04c13d533b9c6cddabf0ea8d7",
+ "item": {
+  "atr": 8.4764,
+  "initial_stop": 332.5572,
+  "planned_entry": "2026-11-05T09:35:00-05:00",
+  "rank": 1,
+  "risk_pct_of_equity": 1.5,
+  "score": 6.0313,
+  "state": "IGNITION",
+  "stop_atr": 2.0,
+  "ticker": "AAPL"
+ },
+ "kind": "entry",
+ "outcome": {
+  "bought": true,
+  "entered": "2026-11-05T20:35",
+  "exit_reason": "swing exit: trail",
+  "exited": "2026-12-15T14:42"
+ },
+ "revealed_at": "2026-12-15",
+ "salt": "185d7c006a045b503e99a4a942214f09",
+ "session": "2026-11-05",
+ "ticker": "AAPL"
+}

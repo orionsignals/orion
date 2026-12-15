@@ -1,0 +1,16 @@
+{
+ "commitment": "310981bd9522919cddf1f2eb3c7294332b1ce91ea42b07c127c18a8e287dfdf8",
+ "item": {
+  "reason": "trail",
+  "ticker": "AAPL"
+ },
+ "kind": "exit",
+ "outcome": {
+  "exited": "2026-12-15T14:42",
+  "sold": true
+ },
+ "revealed_at": "2026-12-15",
+ "salt": "8bd1d04e216303c7ae04e7b387f5910e",
+ "session": "2026-12-15",
+ "ticker": "AAPL"
+}
