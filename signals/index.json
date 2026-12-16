@@ -1,5 +1,19 @@
 [
  {
+  "session": "2026-12-16",
+  "stage": "preopen",
+  "published_at": "2026-12-16T06:07:23+00:00",
+  "n_entries": 0,
+  "n_exits": 0,
+  "market_filter_on": false,
+  "sha256": "2d3685581d8974119b25ce5fbe4590cf29467688d693e8c47ae64daa337ba214",
+  "seq": 1,
+  "note": null,
+  "signature": "3OJGZU+yLHOqa+i2c5aMmJ+r/PcUqNdaZNyohnoFGYYiz7iuPcbBQHnsPB7xwAlO65DIYHAwbo4HKP3wrTJuAQ==",
+  "file": "2026-12-16-preopen.json",
+  "revealed": []
+ },
+ {
   "session": "2026-12-15",
   "stage": "preopen",
   "published_at": "2026-12-15T10:18:49+00:00",
@@ -424,7 +438,28 @@
   "note": null,
   "signature": "e+4MlEsTpwz1AjMzhx2txIphfKekvEkqrjZfIyHJs0KcXpI/1f5OaKWQ3iNvGhAXxTlBYzDRBzllRZaiY/UGAg==",
   "file": "2026-11-18-preopen-2.json",
-  "revealed": []
+  "revealed": [
+   {
+    "kind": "trend_sleeve",
+    "ticker": null,
+    "file": "2026-11-18-trend_sleeve.json",
+    "revealed_at": "2026-12-16",
+    "outcome": {},
+    "item": {
+     "liquidate": false,
+     "targets": {
+      "PSQ": 0.0714,
+      "RWM": 0.0954,
+      "SH": 0.1132,
+      "TBF": 0.162,
+      "USO": 0.0397,
+      "UUP": 0.3434,
+      "XLE": 0.0703,
+      "XLF": 0.1047
+     }
+    }
+   }
+  ]
  },
  {
   "session": "2026-11-18",
@@ -438,7 +473,28 @@
   "note": null,
   "signature": "8PahiRrgYZQW2FEICLbmtjD8oZeGYio0sL89OWOoJji+DGUpCxlUXXGFyffYsbneQ0r4AkTRyR7I/5G44LtGDw==",
   "file": "2026-11-18-preopen.json",
-  "revealed": []
+  "revealed": [
+   {
+    "kind": "trend_sleeve",
+    "ticker": null,
+    "file": "2026-11-18-trend_sleeve.json",
+    "revealed_at": "2026-12-16",
+    "outcome": {},
+    "item": {
+     "liquidate": false,
+     "targets": {
+      "PSQ": 0.0714,
+      "RWM": 0.0954,
+      "SH": 0.1132,
+      "TBF": 0.162,
+      "USO": 0.0397,
+      "UUP": 0.3434,
+      "XLE": 0.0703,
+      "XLF": 0.1047
+     }
+    }
+   }
+  ]
  },
  {
   "session": "2026-11-17",
