@@ -1,5 +1,19 @@
 [
  {
+  "session": "2026-12-17",
+  "stage": "preopen",
+  "published_at": "2026-12-17T01:52:02+00:00",
+  "n_entries": 0,
+  "n_exits": 0,
+  "market_filter_on": false,
+  "sha256": "70e03a54d3d2b71948c9a508f8d5b96fcd5c8055545a647ad5b9f92a15220fad",
+  "seq": 1,
+  "note": null,
+  "signature": "QUC6Y1ddZQaJE9qHfg7GzrCu577PtvpSAcnTKddTuI6s3PCT3/s1n0Wn8LBj1T2dP6bLjG7ZYX8OsE7BssfjCw==",
+  "file": "2026-12-17-preopen.json",
+  "revealed": []
+ },
+ {
   "session": "2026-12-16",
   "stage": "preopen",
   "published_at": "2026-12-16T06:07:23+00:00",
@@ -394,6 +408,26 @@
      "reason": "stop",
      "ticker": "HUM"
     }
+   },
+   {
+    "kind": "trend_sleeve",
+    "ticker": null,
+    "file": "2026-11-19-trend_sleeve.json",
+    "revealed_at": "2026-12-17",
+    "outcome": {},
+    "item": {
+     "liquidate": false,
+     "targets": {
+      "PSQ": 0.0715,
+      "RWM": 0.0955,
+      "SH": 0.1134,
+      "TBF": 0.1637,
+      "USO": 0.0402,
+      "UUP": 0.3435,
+      "XLE": 0.0685,
+      "XLF": 0.1038
+     }
+    }
    }
   ]
  },
@@ -422,6 +456,26 @@
     "item": {
      "reason": "stop",
      "ticker": "HUM"
+    }
+   },
+   {
+    "kind": "trend_sleeve",
+    "ticker": null,
+    "file": "2026-11-19-trend_sleeve.json",
+    "revealed_at": "2026-12-17",
+    "outcome": {},
+    "item": {
+     "liquidate": false,
+     "targets": {
+      "PSQ": 0.0715,
+      "RWM": 0.0955,
+      "SH": 0.1134,
+      "TBF": 0.1637,
+      "USO": 0.0402,
+      "UUP": 0.3435,
+      "XLE": 0.0685,
+      "XLF": 0.1038
+     }
     }
    }
   ]
