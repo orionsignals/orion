@@ -1,5 +1,19 @@
 [
  {
+  "session": "2026-12-18",
+  "stage": "preopen",
+  "published_at": "2026-12-18T00:41:55+00:00",
+  "n_entries": 0,
+  "n_exits": 0,
+  "market_filter_on": false,
+  "sha256": "aab7725ea065a3e7555d852dda3cd0f2329c79b9014e32ca0e3177df6fecfa91",
+  "seq": 1,
+  "note": null,
+  "signature": "0MskRg2cnkxHrva/lPGJ5lsbf2PBlH+C1FSRGZJ0Ubuh3IB/uLE0w8q6IiEAiw7J9jd4lC2Warn4202cddBRAg==",
+  "file": "2026-12-18-preopen.json",
+  "revealed": []
+ },
+ {
   "session": "2026-12-17",
   "stage": "preopen",
   "published_at": "2026-12-17T01:52:02+00:00",
@@ -350,6 +364,26 @@
      "reason": "stop",
      "ticker": "ZETA"
     }
+   },
+   {
+    "kind": "trend_sleeve",
+    "ticker": null,
+    "file": "2026-11-20-trend_sleeve.json",
+    "revealed_at": "2026-12-18",
+    "outcome": {},
+    "item": {
+     "liquidate": false,
+     "targets": {
+      "PSQ": 0.071,
+      "RWM": 0.0938,
+      "SH": 0.1108,
+      "TBF": 0.1649,
+      "USO": 0.0405,
+      "UUP": 0.347,
+      "XLE": 0.069,
+      "XLF": 0.103
+     }
+    }
    }
   ]
  },
@@ -378,6 +412,26 @@
     "item": {
      "reason": "stop",
      "ticker": "ZETA"
+    }
+   },
+   {
+    "kind": "trend_sleeve",
+    "ticker": null,
+    "file": "2026-11-20-trend_sleeve.json",
+    "revealed_at": "2026-12-18",
+    "outcome": {},
+    "item": {
+     "liquidate": false,
+     "targets": {
+      "PSQ": 0.071,
+      "RWM": 0.0938,
+      "SH": 0.1108,
+      "TBF": 0.1649,
+      "USO": 0.0405,
+      "UUP": 0.347,
+      "XLE": 0.069,
+      "XLF": 0.103
+     }
     }
    }
   ]

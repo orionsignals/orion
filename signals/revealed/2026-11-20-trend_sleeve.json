@@ -1,0 +1,22 @@
+{
+ "commitment": "d6a09d1dbc2c408334489eeed39f9224d8cbc8cfef735d5a57681c857edecdc4",
+ "item": {
+  "liquidate": false,
+  "targets": {
+   "PSQ": 0.071,
+   "RWM": 0.0938,
+   "SH": 0.1108,
+   "TBF": 0.1649,
+   "USO": 0.0405,
+   "UUP": 0.347,
+   "XLE": 0.069,
+   "XLF": 0.103
+  }
+ },
+ "kind": "trend_sleeve",
+ "outcome": {},
+ "revealed_at": "2026-12-18",
+ "salt": "9cc8bf76b5bf13037fb1d5c8b91bbc32",
+ "session": "2026-11-20",
+ "ticker": null
+}
