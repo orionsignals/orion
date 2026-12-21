@@ -1,5 +1,19 @@
 [
  {
+  "session": "2026-12-21",
+  "stage": "preopen",
+  "published_at": "2026-12-21T13:56:10+00:00",
+  "n_entries": 0,
+  "n_exits": 0,
+  "market_filter_on": false,
+  "sha256": "35d369538505622a5333053bec0da77b7afa6e8ae856314776d3d2dd051f3497",
+  "seq": 1,
+  "note": null,
+  "signature": "h9C8q7OLBqq3s0avOfbGcLP4nH8K5vIfEg3hWD4c50dfrkW1ZRAJ/Yg5wC2tw6CjEdRXr6wV1VTrm+D+0Ve2DA==",
+  "file": "2026-12-21-preopen.json",
+  "revealed": []
+ },
+ {
   "session": "2026-12-18",
   "stage": "preopen",
   "published_at": "2026-12-18T00:41:55+00:00",
@@ -334,6 +348,17 @@
     "item": {
      "reason": "stop",
      "ticker": "FIVE"
+    }
+   },
+   {
+    "kind": "trend_sleeve",
+    "ticker": null,
+    "file": "2026-11-23-trend_sleeve.json",
+    "revealed_at": "2026-12-21",
+    "outcome": {},
+    "item": {
+     "liquidate": false,
+     "targets": null
     }
    }
   ]
