@@ -1,0 +1,13 @@
+{
+ "commitment": "03c91e427dd513361ac31279f8dd94ab5f05b3e9821d427c87bde2dd7c7509be",
+ "item": {
+  "liquidate": false,
+  "targets": null
+ },
+ "kind": "trend_sleeve",
+ "outcome": {},
+ "revealed_at": "2026-12-23",
+ "salt": "f8472e14d7dd515ef4a07e74d5a43255",
+ "session": "2026-11-25",
+ "ticker": null
+}
