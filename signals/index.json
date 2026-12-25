@@ -1,5 +1,19 @@
 [
  {
+  "session": "2026-12-28",
+  "stage": "close",
+  "published_at": "2026-12-25T18:58:04+00:00",
+  "n_entries": 0,
+  "n_exits": 0,
+  "market_filter_on": false,
+  "sha256": "096ca52ee492100860f4a115f75230eb554e1717bdd3285e31cc9e525f12911f",
+  "seq": 1,
+  "note": null,
+  "signature": "feaD25M//zMF7BQ96dl76Cyx9CZgYRGW2I2EQI0eCPSi6MoUBde9AQ8yrhaQCeOGGvfT4pMOuYfDA+8XuDsyCQ==",
+  "file": "2026-12-28.json",
+  "revealed": []
+ },
+ {
   "session": "2026-12-25",
   "stage": "preopen",
   "published_at": "2026-12-25T01:24:18+00:00",
