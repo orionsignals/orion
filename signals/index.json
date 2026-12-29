@@ -1,5 +1,19 @@
 [
  {
+  "session": "2026-12-29",
+  "stage": "preopen",
+  "published_at": "2026-12-29T03:46:15+00:00",
+  "n_entries": 0,
+  "n_exits": 0,
+  "market_filter_on": false,
+  "sha256": "682160c073fa24bb007c63c5736d17d7dee5d2b8daf5174af64989cd1c8024e8",
+  "seq": 1,
+  "note": null,
+  "signature": "AWAM4AiudVsBd+8Y2O+9MH3MbIW65WiALcgPnHHHOZTj3PmGzO9N0gDaEzDuyBuFxPcvA4Qc1JoNm9Lx/jtvBw==",
+  "file": "2026-12-29-preopen.json",
+  "revealed": []
+ },
+ {
   "session": "2026-12-28",
   "stage": "close",
   "published_at": "2026-12-25T18:58:04+00:00",
@@ -319,6 +333,17 @@
     "item": {
      "reason": "trail",
      "ticker": "KDP"
+    }
+   },
+   {
+    "kind": "trend_sleeve",
+    "ticker": null,
+    "file": "2026-12-01-trend_sleeve.json",
+    "revealed_at": "2026-12-29",
+    "outcome": {},
+    "item": {
+     "liquidate": false,
+     "targets": null
     }
    }
   ]
