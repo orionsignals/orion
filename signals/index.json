@@ -1,5 +1,19 @@
 [
  {
+  "session": "2026-12-30",
+  "stage": "preopen",
+  "published_at": "2026-12-30T01:57:46+00:00",
+  "n_entries": 0,
+  "n_exits": 0,
+  "market_filter_on": false,
+  "sha256": "f3b762eb8e87f1b89339dd35967dce29d299ee76b0f75043f2958793fafc02ac",
+  "seq": 1,
+  "note": null,
+  "signature": "9C8v7dcsuKokDZ+TCbDWBE4Hx/A3rufnGPBpDga2qXNLDaKTPgJ6ZjJv/RejzD4kOaagdrNCn6AHAua7z8AnBA==",
+  "file": "2026-12-30-preopen.json",
+  "revealed": []
+ },
+ {
   "session": "2026-12-29",
   "stage": "preopen",
   "published_at": "2026-12-29T03:46:15+00:00",
@@ -292,7 +306,19 @@
   "note": null,
   "signature": "bxFgMhuJmNbTthK1s+nAuwQ8bPd4AZK5jSvwILhfMlMlrUSiuT4IAHaOJf+Rfa+CerOfB4ChYsNZgzVlhQUxBA==",
   "file": "2026-12-02-preopen-2.json",
-  "revealed": []
+  "revealed": [
+   {
+    "kind": "trend_sleeve",
+    "ticker": null,
+    "file": "2026-12-02-trend_sleeve.json",
+    "revealed_at": "2026-12-30",
+    "outcome": {},
+    "item": {
+     "liquidate": false,
+     "targets": null
+    }
+   }
+  ]
  },
  {
   "session": "2026-12-02",
@@ -306,7 +332,19 @@
   "note": null,
   "signature": "et1bVZo+7BrtHPdcuS9+LRkbSNN8cx9Ozy8nfBqusk/fk+O//tWIamPXHnpVF14FQoLL04PQWNv+Nwd+nHolDA==",
   "file": "2026-12-02-preopen.json",
-  "revealed": []
+  "revealed": [
+   {
+    "kind": "trend_sleeve",
+    "ticker": null,
+    "file": "2026-12-02-trend_sleeve.json",
+    "revealed_at": "2026-12-30",
+    "outcome": {},
+    "item": {
+     "liquidate": false,
+     "targets": null
+    }
+   }
+  ]
  },
  {
   "session": "2026-12-01",
