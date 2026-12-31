@@ -1,0 +1,26 @@
+{
+ "algorithm": "ed25519",
+ "public_key_file": "signals/PUBLIC_KEY.txt",
+ "public_key_hex": "e6855a3488a708920b01df5aca4e0727a31d213e9edb03c3ce27d85a70c06d97",
+ "sealed": {
+  "commitments": {
+   "entries": [],
+   "exits": [
+    "7d87d2b3bb5cd3ca08a7755cb595722701d9169029d25b998cc342d9e4105202"
+   ],
+   "trend_sleeve": "57ad9c7dce43654fd8d6bd16594f52e31c5c1f9674a0c74d3f1ddcf4a237a630"
+  },
+  "fingerprint": "bebdf22ac918fe16",
+  "market_filter_on": false,
+  "n_entries": 0,
+  "n_exits": 1,
+  "plan_date": "2026-12-30",
+  "published_at": "2026-12-31T01:47:14+00:00",
+  "schema": "orion-sealed/1",
+  "session": "2026-12-31",
+  "stage": "preopen"
+ },
+ "sha256": "9121860944ef65be87f5ebee043adc23c0d2d1e3fd99adc1849c059260fee2d2",
+ "signature": "i6wnwDEdlzPNCDixmuGv86RbgXN1pL+L+5rZqwUixDu1j/8uwJPLirz9ZswomSqspUFdmWu97Q9j5eNX57iCDA==",
+ "signed_message": "sha256 hex as ascii"
+}
