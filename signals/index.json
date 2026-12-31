@@ -11,7 +11,22 @@
   "note": null,
   "signature": "i6wnwDEdlzPNCDixmuGv86RbgXN1pL+L+5rZqwUixDu1j/8uwJPLirz9ZswomSqspUFdmWu97Q9j5eNX57iCDA==",
   "file": "2026-12-31-preopen.json",
-  "revealed": []
+  "revealed": [
+   {
+    "kind": "exit",
+    "ticker": "TGTX",
+    "file": "2026-12-31-TGTX.json",
+    "revealed_at": "2026-12-31",
+    "outcome": {
+     "exited": "2026-12-31T14:42",
+     "sold": true
+    },
+    "item": {
+     "reason": "trail",
+     "ticker": "TGTX"
+    }
+   }
+  ]
  },
  {
   "session": "2026-12-30",

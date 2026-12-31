@@ -1,0 +1,16 @@
+{
+ "commitment": "7d87d2b3bb5cd3ca08a7755cb595722701d9169029d25b998cc342d9e4105202",
+ "item": {
+  "reason": "trail",
+  "ticker": "TGTX"
+ },
+ "kind": "exit",
+ "outcome": {
+  "exited": "2026-12-31T14:42",
+  "sold": true
+ },
+ "revealed_at": "2026-12-31",
+ "salt": "ac329d2bf20c133e2b112e9b564a2cf5",
+ "session": "2026-12-31",
+ "ticker": "TGTX"
+}
