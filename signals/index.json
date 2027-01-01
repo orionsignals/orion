@@ -1,5 +1,19 @@
 [
  {
+  "session": "2027-01-01",
+  "stage": "preopen",
+  "published_at": "2027-01-01T01:59:22+00:00",
+  "n_entries": 0,
+  "n_exits": 0,
+  "market_filter_on": false,
+  "sha256": "500be931d5211f8bc497557fe20cf4460e4a4dbeb2416ea15fd126521865c240",
+  "seq": 1,
+  "note": null,
+  "signature": "KPglGFzNxekpDncfr1nTvOUqYfuBbry6A1GsYbaAu5nZuaipL7oYnB+X9QP4S35MACTPmvebt9slupzia07CCw==",
+  "file": "2027-01-01-preopen.json",
+  "revealed": []
+ },
+ {
   "session": "2026-12-31",
   "stage": "preopen",
   "published_at": "2026-12-31T01:47:14+00:00",
@@ -307,7 +321,19 @@
   "note": null,
   "signature": "UaW9CMVV1cUvXSMiXP90wMH10KnYBDMMresK90RHEiCa02BwN484mw1XnkiFEznk972LTjd8RXGPuOjtCx79Ag==",
   "file": "2026-12-04-preopen.json",
-  "revealed": []
+  "revealed": [
+   {
+    "kind": "trend_sleeve",
+    "ticker": null,
+    "file": "2026-12-04-trend_sleeve.json",
+    "revealed_at": "2027-01-01",
+    "outcome": {},
+    "item": {
+     "liquidate": false,
+     "targets": null
+    }
+   }
+  ]
  },
  {
   "session": "2026-12-03",
